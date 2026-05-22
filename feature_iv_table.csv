@@ -1,0 +1,24 @@
+Feature,IV,Predictive Power
+interest_rate,0.4057,Strong
+annual_income,0.3646,Strong
+log_income,0.3646,Strong
+dti_x_rate,0.2415,Medium
+num_delinquencies_2yr,0.2409,Medium
+delinq_intensity,0.2388,Medium
+months_since_oldest_account,0.2387,Medium
+employment_length_years,0.1619,Medium
+pct_accounts_current,0.0945,Weak
+dti_ratio,0.0908,Weak
+num_open_accounts,0.0835,Weak
+credit_utilisation_pct,0.0568,Weak
+num_hard_inquiries_6mo,0.0535,Weak
+loan_amount,0.0531,Weak
+total_revolving_balance,0.0462,Weak
+log_balance,0.0462,Weak
+home_ownership,0.0014,Useless
+months_at_current_address,0.0008,Useless
+application_dow,0.0006,Useless
+region,0.0004,Useless
+loan_purpose,0.0004,Useless
+email_domain_type,0.0002,Useless
+has_prior_delinquency,0.0,Useless
