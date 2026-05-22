@@ -1,3 +1,9 @@
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-App-red)
+![AUC](https://img.shields.io/badge/AUC-0.7822-brightgreen)
+![Gini](https://img.shields.io/badge/Gini-0.5644-brightgreen)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
 # DataQuest 2026 — Credit Risk Intelligence Platform
 
 ## 🎯 Project Summary
